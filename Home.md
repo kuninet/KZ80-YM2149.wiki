@@ -9,6 +9,8 @@
 * KiCADデータ、基板製造データは以下にあります。
     * https://github.com/kuninet/KZ80-YM2149/tree/master/KiCAD
 
+![基板写真](img/KZ80-PSG.jpg)
+
 ## 回路図&回路
 
 ![回路図](https://raw.githubusercontent.com/kuninet/KZ80-YM2149/master/image/KZ80-YM2149.jpg)
