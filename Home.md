@@ -84,3 +84,7 @@
 
 ## 参考URL
 * https://www.clarestudio.org/elec/misc/joystick.html
+* KUNI-NET BLOG
+  * KZ80マイコン 偽MSX1へ〜PSG音源&ジョイスティック
+    * https://kuninet.org/2019/11/26/kz80%e3%83%9e%e3%82%a4%e3%82%b3%e3%83%b3-%e5%81%bdmsx1%e3%81%b8%e3%80%9cpsg%e9%9f%b3%e6%ba%90%e3%82%b8%e3%83%a7%e3%82%a4%e3%82%b9%e3%83%86%e3%82%a3%e3%83%83%e3%82%af1/
+    *  https://kuninet.org/2019/11/28/kz80%e3%83%9e%e3%82%a4%e3%82%b3%e3%83%b3-%e5%81%bdmsx1%e3%81%b8%e3%80%9cpsg%e9%9f%b3%e6%ba%90%e3%82%b8%e3%83%a7%e3%82%a4%e3%82%b9%e3%83%86%e3%82%a3%e3%83%83%e3%82%af2/
