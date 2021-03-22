@@ -11,7 +11,7 @@
 ## KiCADデータ、基板製造データについて
 
 * KiCADデータ、基板製造データは以下にあります。
-    * https://github.com/kuninet/KZ80-YM2149/releases/tag/1.0
+    * https://github.com/kuninet/KZ80-YM2149/releases/tag/2.0
 
 ## 回路図&回路
 
